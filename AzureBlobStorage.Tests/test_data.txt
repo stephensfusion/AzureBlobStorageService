@@ -1,0 +1,19 @@
+Unit        Unit name                   Input                                             Output
+1           Upload file                 upload\test.txt                                   uploaded succesfully
+2           Existst after upload        test.txt                                          true
+3           Delete file                 test.txt                                          deletes succesfully
+4           Exists after delete         test.txt                                          false
+5           Retrieve metadata           test.txt                                          Return same metadata with the original file
+6           Update metadata             test.txt set filename=update.txt                  Updates succesfully
+7           Download stream             test.txt                                          Returns file test.txt
+8           Empty path                  string.Empty()                                    Throws exception i.e ArgumentNullException
+9           Whitespace                  "   "                                             Throws exception i.e ArgumentNullException
+10          Null path                   Null                                              Throws exception i.e ArgumentNullException
+11          Null stream                 Null                                              Throws exception i.e ArgumentNullException
+12          Null metadata               Null                                              Throws exception i.e ArgumentNullException
+13          Negative filesize           -1                                                Throws exception i.e ArgumentException
+14          Empty file name             string.Empty()                                    Throws exception i.e ArgumentException
+15          Empty filetype              string.Empty()                                    Throws exception i.e ArgumentException
+16          Delete missing object       nonexisting.txt                                   Exits silenlty
+17          cancellation token applied  CancellationToken.token                           Operation stops
+18          Illegal object              Input path i.e test?.txt                          ArgumentException

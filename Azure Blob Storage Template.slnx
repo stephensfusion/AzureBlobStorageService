@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AzureBlobStorage.Core/AzureBlobStorage.Core.csproj" />
+  <Project Path="AzureBlobStorage.Tests/AzureBlobStorage.Tests.csproj" />
+</Solution>
