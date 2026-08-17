@@ -26,7 +26,7 @@ public class AzureBlobStorageProviderUnitTests (AzureBlobStorageProvider _servic
        }) );
         Assert.Null(exception);
     }
-    //Uploading emptypath
+    //Uploading empty path
     
     [Fact]
     public async Task UploadAsync_EmptyPath_ShouldThrowArgumentException()
